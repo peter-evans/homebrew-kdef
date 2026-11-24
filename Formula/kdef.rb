@@ -5,40 +5,40 @@
 class Kdef < Formula
   desc "Declarative resource management for Kafka"
   homepage "https://github.com/peter-evans/kdef"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/peter-evans/kdef/releases/download/v0.6.0/kdef_0.6.0_darwin_x86_64.tar.gz"
-      sha256 "6caad04a9adf07738202308c3f2b718158aa121d9b55b93dd5bd13cbf37cb31e"
+      url "https://github.com/peter-evans/kdef/releases/download/v0.7.0/kdef_0.7.0_darwin_x86_64.tar.gz"
+      sha256 "f0a8eee8f9ac9b2a4e9c606da38e57ef0ef3f83d7e379a7f5492efd3fdeffdfb"
 
-      def install
+      define_method(:install) do
         bin.install "kdef"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/peter-evans/kdef/releases/download/v0.6.0/kdef_0.6.0_darwin_arm64.tar.gz"
-      sha256 "6179696b0446ff189cb6bb306c3cf02a31ed1c90083cb48c7a74115bf389cc4f"
+      url "https://github.com/peter-evans/kdef/releases/download/v0.7.0/kdef_0.7.0_darwin_arm64.tar.gz"
+      sha256 "b0a19124c0847cdc2a079b9dd73f60c885049bb39cd6ceb3c695df4b3e914c51"
 
-      def install
+      define_method(:install) do
         bin.install "kdef"
       end
     end
   end
 
   on_linux do
-    if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/peter-evans/kdef/releases/download/v0.6.0/kdef_0.6.0_linux_x86_64.tar.gz"
-      sha256 "324724bfbfe4db9b5667d28f7cd2dcfdb55e0e96bf1a593ccb10fa185a9ad9a5"
-      def install
+    if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
+      url "https://github.com/peter-evans/kdef/releases/download/v0.7.0/kdef_0.7.0_linux_x86_64.tar.gz"
+      sha256 "2843e2100aee1bd58a1d5122123f5e6e51f38a24ee7cc05e4086523d3bc99360"
+      define_method(:install) do
         bin.install "kdef"
       end
     end
-    if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/peter-evans/kdef/releases/download/v0.6.0/kdef_0.6.0_linux_arm64.tar.gz"
-      sha256 "29b6cd23f348086c7c3306066fc2a75946d5ef33cce7cec18250c88f0f5cdd6c"
-      def install
+    if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
+      url "https://github.com/peter-evans/kdef/releases/download/v0.7.0/kdef_0.7.0_linux_arm64.tar.gz"
+      sha256 "70949327b36a31f8966d2ca249a75277b41f913e16702c415fbc2ff0d30afb22"
+      define_method(:install) do
         bin.install "kdef"
       end
     end
