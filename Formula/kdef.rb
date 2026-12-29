@@ -5,21 +5,21 @@
 class Kdef < Formula
   desc "Declarative resource management for Kafka"
   homepage "https://github.com/peter-evans/kdef"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/peter-evans/kdef/releases/download/v0.7.0/kdef_0.7.0_darwin_x86_64.tar.gz"
-      sha256 "f0a8eee8f9ac9b2a4e9c606da38e57ef0ef3f83d7e379a7f5492efd3fdeffdfb"
+      url "https://github.com/peter-evans/kdef/releases/download/v0.7.1/kdef_0.7.1_darwin_x86_64.tar.gz"
+      sha256 "55457d2b636f902814bca993aad908ae5bee9dd567155f5e13a5871c5684c69a"
 
       define_method(:install) do
         bin.install "kdef"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/peter-evans/kdef/releases/download/v0.7.0/kdef_0.7.0_darwin_arm64.tar.gz"
-      sha256 "b0a19124c0847cdc2a079b9dd73f60c885049bb39cd6ceb3c695df4b3e914c51"
+      url "https://github.com/peter-evans/kdef/releases/download/v0.7.1/kdef_0.7.1_darwin_arm64.tar.gz"
+      sha256 "3a0cd517886b42728df1824b8115b5f1f31d93c22ea289825ed51813eefaabdf"
 
       define_method(:install) do
         bin.install "kdef"
@@ -29,15 +29,15 @@ class Kdef < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/peter-evans/kdef/releases/download/v0.7.0/kdef_0.7.0_linux_x86_64.tar.gz"
-      sha256 "2843e2100aee1bd58a1d5122123f5e6e51f38a24ee7cc05e4086523d3bc99360"
+      url "https://github.com/peter-evans/kdef/releases/download/v0.7.1/kdef_0.7.1_linux_x86_64.tar.gz"
+      sha256 "451b362578e1b66c88311ed513386e7f809dcdbeab021b5e8ab058e421398a25"
       define_method(:install) do
         bin.install "kdef"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/peter-evans/kdef/releases/download/v0.7.0/kdef_0.7.0_linux_arm64.tar.gz"
-      sha256 "70949327b36a31f8966d2ca249a75277b41f913e16702c415fbc2ff0d30afb22"
+      url "https://github.com/peter-evans/kdef/releases/download/v0.7.1/kdef_0.7.1_linux_arm64.tar.gz"
+      sha256 "6ba195e2cccac56557f8f1784cef6dfed51adcb87eb6a7c2e3034ea835cfbd8e"
       define_method(:install) do
         bin.install "kdef"
       end
